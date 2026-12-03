@@ -10,18 +10,21 @@ O núcleo preserva argumento, dados, citações, conceitos, qualificadores e voz
 
 A skill não impõe IMRaD, hipóteses, saturação, acordo entre codificadores ou outros critérios incompatíveis com o desenho do trabalho. Pesquisa externa, múltiplos agentes e ferramentas auxiliares não são exigidos por padrão.
 
-## O que muda na versão 1.1.0
+## O que muda na versão 1.2.0
 
-Revisão substantiva de manuscrito completo começa por diagnóstico interno proporcional, sem exigir parecer visível ou nova permissão para elaboração já autorizada. Mudanças substantivas têm registro de localização, base e pendências; correções linguísticas continuam diretas.
+A versão 1.2.0 acrescenta cinco módulos operacionais voltados ao planejamento de manuscrito, roteamento retórico, calibração de afirmações, movimentos retóricos e desenvolvimento de discussão, contribuição e conclusão. O núcleo passa a organizar as tarefas em três fluxos distintos (operação delimitada, operação substantiva e preparação internacional como camada complementar) e explicita uma ordem de precedência entre integridade científica, pedido do usuário, fidelidade aos materiais, requisitos editoriais e escolhas retóricas. Os módulos de gêneros e seções, internacionalização, tradução, argumentação, auditoria e avaliação foram ampliados com procedimentos concretos, sem impor fórmulas fixas nem listas universais de palavras proibidas ao texto do usuário. Um banco de 25 exemplos didáticos sintéticos foi criado em `assets/exemplos-retoricos/`, acompanhado de onze modelos opcionais novos em `assets/modelos.md`. Sete casos novos foram acrescentados a `assets/casos-avaliacao.json`, totalizando 39 cenários comportamentais. Os casos novos ainda não foram executados e não há medição de desempenho que comprove ganho empírico entre versões.
 
-A preparação internacional distingue gênero, contribuição e requisitos atuais. Métodos mistos recebem orientação própria de integração, e texto como dado/IA distingue classificação de interpretação. A auditoria da versão entregue preserva diferenças legítimas de denominadores e explicita o que não pôde ser verificado.
+## Versões anteriores
+
+A versão 1.1.0 introduziu diagnóstico interno proporcional antes de revisões substantivas de manuscritos completos, registro de mudanças substantivas, critérios condicionais de preparação internacional, módulos de métodos mistos e texto como dado/IA e recusa a notas ou probabilidades de aceite. A versão 1.1.0 permanece acessível integralmente na tag [`escritaacademica-v1.1.0`](https://github.com/cardososampaio/rcs-skills-academicas/tree/escritaacademica-v1.1.0/skills/escritaacademica) do repositório.
 
 ## Estrutura
 
-- [`SKILL.md`](SKILL.md) contém o protocolo principal e o roteamento entre módulos.
-- [`references/`](references/) contém módulos especializados carregados conforme a tarefa.
-- [`assets/modelos.md`](assets/modelos.md) reúne modelos de apoio.
-- [`assets/casos-avaliacao.json`](assets/casos-avaliacao.json) contém casos para avaliação comportamental.
+- [`SKILL.md`](SKILL.md) contém o protocolo principal, a ordem de precedência, os três fluxos e o roteamento entre módulos.
+- [`references/`](references/) contém 22 módulos especializados carregados conforme a tarefa, incluindo planejamento de manuscrito, roteamento retórico, calibração de afirmações, movimentos retóricos e discussão e contribuição.
+- [`assets/exemplos-retoricos/`](assets/exemplos-retoricos/indice.md) reúne o índice e quatro arquivos com 25 exemplos didáticos sintéticos por gênero e operação.
+- [`assets/modelos.md`](assets/modelos.md) reúne modelos opcionais de apoio.
+- [`assets/casos-avaliacao.json`](assets/casos-avaliacao.json) contém 39 casos sintéticos para avaliação comportamental.
 - [`scripts/check_package.py`](scripts/check_package.py) verifica estrutura, links e regressões determinísticas.
 - [`scripts/compare_text.py`](scripts/compare_text.py) auxilia a detectar alterações em números, citações e fragmentos protegidos.
 - [`agents/openai.yaml`](agents/openai.yaml) fornece metadados de interface para ambientes compatíveis.
@@ -62,6 +65,6 @@ A skill não autoriza inventar dados, referências, páginas, citações, proced
 
 ## Citação
 
-> Sampaio, Rafael Cardoso. *Escrita Acadêmica*. Skill para agentes de IA. Versão 1.1.0. 2026.
+> Sampaio, Rafael Cardoso. *Escrita Acadêmica*. Skill para agentes de IA. Versão 1.2.0. 2026.
 
 Licença MIT conforme o arquivo LICENSE da raiz do repositório.

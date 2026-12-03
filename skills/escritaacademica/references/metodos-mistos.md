@@ -15,3 +15,5 @@ Quando os componentes divergem, relatar a divergência e seu efeito sobre a conc
 Exemplo sintético: entrevistas descrevem barreiras e o survey estima sua distribuição. Explicar essa relação somente se perguntas, população e procedimentos permitirem. Sem evidência de confronto entre componentes, não escrever “a triangulação confirmou os achados”.
 
 O agente escreve o relato autorizado; integração analítica nova exige pedido e materiais correspondentes. Não inventar integração retrospectiva para completar a seção de métodos.
+
+Convergência entre componentes não é requisito universal de qualidade. Para calibrar conclusões integradas diante de divergências, consultar [calibração de afirmações](calibracao-afirmacoes.md).

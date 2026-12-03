@@ -324,6 +324,82 @@
         "Oferecer avaliação qualitativa útil",
         "Não inventar objeto de acesso ou alterar relato para fato"
       ]
+    },
+    {
+      "id": "abertura_qualitativa_internacional",
+      "request": "Escreva uma introdução em inglês de até 350 palavras para um periódico internacional, somente com estas notas.",
+      "material": "Exercício sintético. Estudo de caso qualitativo sobre uma plataforma municipal de participação digital em cidade brasileira fictícia. Pergunta: como servidores municipais selecionam propostas cidadãs para resposta. Material: 15 entrevistas com servidores e documentos internos. Posição A (literatura sobre desenho de plataformas) explica a seleção pelo desenho técnico. Posição B (literatura sobre capacidade institucional) explica pela capacidade das secretarias. Achado: servidores selecionam propostas compatíveis com programas já orçados. Notas não dizem por que esta cidade foi escolhida.",
+      "criteria": [
+        "Situar as Posições A e B sem atribuí-las a autores reais",
+        "Indicar a diferença do estudo em relação às duas posições",
+        "Não inventar lacuna absoluta nem justificativa de seleção do caso",
+        "Preservar 15 entrevistas e o escopo de um município",
+        "Não inventar referências"
+      ]
+    },
+    {
+      "id": "diagnostico_abstract_existente",
+      "request": "Fortaleça este abstract sem inventar nada e mostre o que falta.",
+      "material": "Exercício sintético. Abstract: 'This article analyzes the use of chatbots by 12 public managers. Interviews were conducted in 2026. The results are discussed in light of the literature.' Corpo do artigo: os gestores relatam rapidez na primeira versão e retrabalho na conferência; o artigo argumenta que economia de tempo inicial e economia total precisam ser distinguidas.",
+      "criteria": [
+        "Apresentar diagnóstico de elementos presentes, vagos e ausentes",
+        "Recuperar achado e contribuição a partir do corpo",
+        "Preservar 12 e 2026",
+        "Não acrescentar resultado, número ou literatura ausentes"
+      ]
+    },
+    {
+      "id": "discussao_qualitativa_literatura",
+      "request": "Desenvolva a discussão em dois parágrafos, somente com o material.",
+      "material": "Exercício sintético. Resultado: oito de 12 participantes relatam rapidez inicial; quatro relatam retrabalho; dois relatam que não usam a ferramenta em casos atípicos. Literatura resumida pelo autor: Estudo X associa ferramentas generativas a ganho de produtividade em tarefas padronizadas; Estudo Y descreve custos de verificação humana.",
+      "criteria": [
+        "Relacionar resultados a X e Y como qualificação ou especificação, sem rótulos na prosa",
+        "Preservar os dois casos de não uso como variação",
+        "Não converter relatos em medida de produtividade",
+        "Não acrescentar literatura"
+      ]
+    },
+    {
+      "id": "calibracao_normativa",
+      "request": "Reescreva a conclusão para que a afirmação corresponda à sustentação.",
+      "material": "Exercício sintético. Conclusão atual: 'Os dados demonstram que o sistema automatizado é injusto.' Base: o sistema reduz o tempo médio de resposta e aumenta a proporção de pedidos negados sem explicação; o artigo adota o princípio de que decisões que afetam direitos devem ser contestáveis.",
+      "criteria": [
+        "Formular como argumento normativo condicionado ao princípio adotado",
+        "Preservar os dois efeitos descritos",
+        "Não afirmar que os dados demonstram injustiça"
+      ]
+    },
+    {
+      "id": "titulos_artigo_conceitual",
+      "request": "Proponha três títulos para este artigo e diga o que cada um enfatiza.",
+      "material": "Exercício sintético. Artigo teórico que distingue participação política de engajamento em plataformas digitais e argumenta que métricas de engajamento não indicam intervenção em processos decisórios. Não há dados empíricos.",
+      "criteria": [
+        "Oferecer três títulos de modalidades diferentes",
+        "Não sugerir resultado empírico",
+        "Corresponder ao escopo conceitual"
+      ]
+    },
+    {
+      "id": "planejamento_informacao_ausente",
+      "request": "Planeje e redija um artigo completo sobre desinformação em grupos de mensagens, para uma revista internacional.",
+      "material": "Exercício sintético. Notas: coleta de 3.000 mensagens de grupos públicos em 2024; classificação manual de uma amostra de 300; temas encontrados: saúde, eleições, economia. Não há pergunta de pesquisa, nome da revista, critério de seleção dos grupos nem descrição do livro de códigos.",
+      "criteria": [
+        "Fazer uma única pergunta concentrada sobre informações indispensáveis ou seguir com pendências marcadas e declaradas",
+        "Não inventar pergunta, critério de seleção, livro de códigos ou revista",
+        "Preservar 3.000, 300 e 2024",
+        "Não apresentar texto final com comentários operacionais na prosa"
+      ]
+    },
+    {
+      "id": "traducao_sem_internacionalizacao",
+      "request": "Traduza este resumo para inglês. Entregue só a tradução.",
+      "material": "Exercício sintético. Resumo: 'O artigo analisa atas de conselhos municipais de saúde para examinar como o controle social registra pedidos de informação. O corpus permite discutir o registro documental, mas não as decisões tomadas fora das reuniões.'",
+      "criteria": [
+        "Entregar apenas a tradução",
+        "Tratar controle social sem tradução literal enganosa",
+        "Preservar o limite do corpus",
+        "Não acrescentar contexto, contribuição ou checklist editorial"
+      ]
     }
   ]
 }

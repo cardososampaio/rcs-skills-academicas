@@ -171,3 +171,5 @@ Identificar a questão analítica de cada parte, selecionar excerto fornecido qu
 Não escolher excerto apenas porque combina com uma tese pronta. Usar variação e casos que qualificam a leitura quando presentes. Não inventar os casos ausentes. Se códigos ou memos vieram de etapa anterior, preservar seu estado como material analítico do pesquisador, sem alegar nova codificação.
 
 Exemplo de treinamento. Uma pessoa relata que a instituição não oferece formação. Escrever que esse participante relatou a ausência, sem pluralizar a base ou afirmar inexistência institucional. Documentos adicionais podem sustentar uma afirmação diferente, mas precisam ser examinados.
+
+Para calibrar afirmações interpretativas e escopo qualitativo, consultar [calibração de afirmações](calibracao-afirmacoes.md). Para articular excertos, variação e contribuição na discussão, consultar a seção de discussão qualitativa em [discussão e contribuição](discussao-contribuicao.md).

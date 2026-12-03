@@ -162,3 +162,5 @@ Para cada resultado principal, conferir amostra analítica, modelo ou procedimen
 Se tabelas usam amostras distintas, preservar a diferença e exigir explicação documentada. Não uniformizar denominadores. Se dados do corpo e tabelas discordam, localizar conflito e procurar material que o resolve.
 
 Exemplo de treinamento. Uma estimativa observacional de associação não permite escrever que o preditor produziu o desfecho. A inclusão de controles, isoladamente, não muda essa fronteira. Reportar o que foi estimado, sem inventar controles, intervalos ou teste de robustez.
+
+Para conferir relações entre resultado, incerteza, inferência e causalidade nas afirmações centrais, usar o mapa de afirmações em [calibração de afirmações](calibracao-afirmacoes.md).

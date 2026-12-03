@@ -28,6 +28,8 @@ Na bibliografia completa, verificar correspondência corpo, notas e lista. Não 
 
 Conferir título, resumo, introdução, abordagem, análise, discussão e conclusão conforme gênero. Verificar conceitos e traduções, unidades e denominadores, população, período e versões de resultados. Diferenciar projeto e pesquisa realizada.
 
+Conferir também a coerência da rota em [roteamento retórico](roteamento-retorico.md), a formulação da contribuição em [discussão e contribuição](discussao-contribuicao.md), o mapa de afirmações e o alinhamento de força entre título, resumo, abstract, introdução e conclusão em [calibração de afirmações](calibracao-afirmacoes.md), a consistência do glossário em [tradução](traducao.md), os requisitos editoriais documentados em [internacionalização](internacionalizacao.md) e a preservação da voz autoral em [prosa e estilo](prosa-estilo.md). Priorizar as partes afetadas e os problemas materiais. Não repetir verificações já feitas.
+
 Conferir que parágrafos movidos conservam antecedentes e que tabelas, figuras, notas e referências internas permanecem localizáveis. Uma nova versão de texto não equivale a arquivo de submissão preservado.
 
 ## Prosa e destino

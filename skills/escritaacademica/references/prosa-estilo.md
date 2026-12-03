@@ -24,7 +24,7 @@ Tratar padrões como indicações de revisão, não como detector de autoria. Um
 | Fecho que só elogia a importância do tema | Formular consequência sustentada ou cortar |
 | Repetição em novas palavras | Fundir ou retirar sem apagar qualificação |
 
-Não acrescentar fatos específicos apenas para tornar um parágrafo menos genérico. A especificidade deve vir da base ou de elaboração intelectual autorizada. Não inserir erros, informalidade ou irregularidade artificial para simular escrita humana.
+Não acrescentar fatos específicos apenas para tornar um parágrafo menos genérico. A especificidade deve vir da base ou de elaboração intelectual autorizada. Não inserir erros, informalidade ou irregularidade artificial para simular escrita humana. Quando a prosa genérica decorre de falta de argumento, ir para [movimentos retóricos](movimentos-retoricos.md) em vez de só reescrever frases.
 
 ## Trabalhar no nível do parágrafo
 

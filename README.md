@@ -11,7 +11,7 @@ O repositório reúne protocolos operacionais para busca bibliográfica, revisã
 | [Parecerista Acadêmico](skills/parecerista-academico/) | Avaliar manuscritos e produzir pareceres rastreáveis e construtivos | 2.1.0 |
 | [Fichamento Acadêmico](skills/fichamento-academico/) | Produzir fichamentos densos, verificáveis e reutilizáveis | 3.0.0 |
 | [Melhorar Prompts Acadêmicos](skills/melhorar-prompts-academicos/) | Criar, avaliar e reescrever prompts para tarefas acadêmicas | 1.0.0 |
-| [Escrita Acadêmica](skills/escritaacademica/) | Planejar, redigir, revisar, reestruturar, traduzir e auditar textos acadêmicos | 1.1.0 |
+| [Escrita Acadêmica](skills/escritaacademica/) | Planejar, redigir, revisar, reestruturar, traduzir e auditar textos acadêmicos | 1.2.0 |
 | [Busca Acadêmica](skills/busca-academica/) | Buscar e revisar literatura brasileira e internacional, com CSV, BibTeX e relatórios | 1.0.0 |
 
 ### Parecerista Acadêmico

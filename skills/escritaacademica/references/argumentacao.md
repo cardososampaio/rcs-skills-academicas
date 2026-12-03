@@ -26,15 +26,11 @@ Planejar percurso para o leitor acompanhar a resposta. Introduzir conceitos ante
 
 Testar transições. A frase seguinte decorre da anterior, a qualifica, a compara ou muda de assunto. Retirar conector que simula relação ausente. Evitar teoria abandonada após a seção inicial, descrição sem consequência e discussão que ignora os resultados.
 
-Permitir percursos históricos ou ensaísticos não lineares quando sua função estiver clara. Não forçar uma sentença tópica em todo parágrafo.
+Permitir percursos históricos ou ensaísticos não lineares quando sua função estiver clara. Não forçar uma sentença tópica em todo parágrafo. Para procedimentos concretos de frase, parágrafo e transição, consultar [movimentos retóricos](movimentos-retoricos.md).
 
 ## Formular contribuição proporcional
 
-Identificar o que muda na compreensão do problema se o argumento for aceito. Reconhecer contribuição empírica, conceitual, interpretativa, normativa, histórica, metodológica ou de síntese.
-
-Não tratar contribuição como novidade absoluta. Um novo caso pode informar uma condição de aplicação, revisar interpretação ou documentar variação. Explicar somente a função sustentada. Não chamar um caso de crítico por conveniência editorial.
-
-Contribuição local ou regional pode atender ao gênero e público. Não convertê-la em teoria universal. Para destino internacional, aplicar o recurso específico.
+Identificar o que muda na compreensão do problema se o argumento for aceito, respeitando os limites do desenho e do público. O procedimento completo para tipos de contribuição, relações com a literatura e formulação proporcional está em [discussão e contribuição](discussao-contribuicao.md), e o posicionamento para periódicos estrangeiros em [internacionalização](internacionalizacao.md).
 
 ## Tratar alternativas
 
@@ -48,7 +44,7 @@ Quando coexistirem interpretações, identificar material favorável, limites e 
 
 Preservar tempo, espaço, população, corpus, domínio conceitual e condições. Não generalizar postagem para opinião populacional nem relato para prática institucional confirmada.
 
-Não enfraquecer fatos e métodos documentados com cautela ritual. Não fortalecer inferência por estilo. Modalização não substitui fundamento.
+Não enfraquecer fatos e métodos documentados com cautela ritual. Não fortalecer inferência por estilo. Modalização não substitui fundamento. Para tipologia de afirmações, mapa de afirmações e escolha de verbos em português e inglês, consultar [calibração de afirmações](calibracao-afirmacoes.md).
 
 Exemplo de treinamento.
 

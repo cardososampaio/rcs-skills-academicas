@@ -21,6 +21,9 @@ REQUIRED = {
     "references/internacionalizacao.md", "references/textos-longos.md",
     "references/auditoria.md", "references/avaliacao.md",
     "references/pre-submissao.md", "references/metodos-mistos.md", "references/texto-dados-ia.md",
+    "references/planejamento-manuscrito.md", "references/roteamento-retorico.md",
+    "references/calibracao-afirmacoes.md", "references/movimentos-retoricos.md",
+    "references/discussao-contribuicao.md",
 }
 
 

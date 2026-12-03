@@ -1,5 +1,19 @@
 # Preparação para leitores e publicações internacionais
 
+## Percurso
+
+- Separar três avaliações
+- Identificar destino sem presumir normas
+- Checklist editorial
+- Regra, orientação e convenção
+- Tornar contribuição reconhecível
+- Explicar o caso brasileiro
+- Posicionar literatura
+- Revisar partes visíveis
+- Resumos e força das afirmações
+- Revisão e resposta editorial
+- Encerrar com evidência
+
 ## Separar três avaliações
 
 Avaliar qualidade científica, legibilidade para o público e adequação ao destino como questões relacionadas, mas diferentes. Fluência em inglês não resolve ausência de sustentação. Um argumento situado pode ser adequado a público regional sem pretensão universal.
@@ -10,9 +24,46 @@ Aplicar quando o usuário pede preparar, posicionar ou revisar para leitores int
 
 Usar tipo de publicação, área, público e instruções fornecidas. Se uma revista é indicada e o usuário pede preparação para ela, consultar requisitos pertinentes no escopo autorizado, sem nova permissão para leitura. Distinguir regras oficiais, orientação editorial e padrões inferidos de artigos publicados.
 
+Seguir oito passos quando o destino está definido.
+
+1. Consultar a página oficial do periódico quando houver autorização e acesso.
+2. Identificar o tipo de artigo pertinente ao manuscrito.
+3. Verificar o escopo temático e disciplinar do periódico.
+4. Identificar os requisitos editoriais pertinentes à tarefa atual.
+5. Separar regras oficiais publicadas de convenções inferidas.
+6. Registrar fonte e data de acesso de cada requisito verificado.
+7. Aplicar os requisitos documentados antes de redigir ou reestruturar.
+8. Conferir a versão final contra os requisitos registrados.
+
+Não deixar para depois da redação a descoberta do limite de palavras ou da estrutura exigida.
+
 Verificar requisitos específicos atuais, inclusive tipo de artigo e escopo; eles também podem mudar. Material fornecido sem data não comprova vigência atual. Verificar extensão, resumo, referências, anonimização, transparência e declarações quando pertinentes. Registrar URL e data de acesso em tarefa de submissão. Se a página não abrir, marcar exigência não verificada e continuar o trabalho de manuscrito. Não inventar política, taxa, limite ou probabilidade de aceitação.
 
 Sem destino definido, melhorar legibilidade do argumento e discutir categorias de público se solicitado. Não tornar a ausência de revista uma falha científica. Não recomendar veículo específico de memória.
+
+## Checklist editorial
+
+Usar este checklist apenas em preparação efetiva de manuscrito para submissão a periódico definido. Não produzir o checklist em tradução simples ou revisão localizada.
+
+Itens pertinentes a verificar conforme o destino. Escopo, tipos de artigo, limite de palavras, estrutura, limite e estrutura do abstract, descritores (keywords), variante linguística, estilo de referências, anonimização, metadados, formato de submissão, ética, financiamento, conflito de interesses, disponibilidade de dados, disponibilidade de código, declaração de uso de IA, tabelas, figuras, material suplementar e carta de apresentação.
+
+Classificar cada item em um de cinco estados.
+
+- **Verificado.** Requisito confirmado em fonte oficial datada e atendido ou registrado.
+- **Não verificado.** Página inacessível, sem autorização de consulta ou informação ausente no material.
+- **Não aplicável.** Exigência estranha ao gênero ou ao desenho do manuscrito.
+- **Pendente.** Requisito conhecido que ainda exige ajuste no manuscrito.
+- **Depende do autor.** Declaração, arquivo ou decisão exclusiva do autor, como financiamento ou conflito de interesses.
+
+## Regra, orientação e convenção
+
+Distinguir três estatutos editoriais para evitar exigências artificiais.
+
+- **Regra oficial.** Exigência publicada pelo periódico nas instruções aos autores ou políticas formais.
+- **Orientação editorial.** Preferência declarada em editoriais, guias ou documentos de boas práticas da revista.
+- **Convenção inferida.** Padrão recorrente observado em artigos publicados no periódico.
+
+Examinar artigos recentes do periódico apenas quando houver pedido explícito e acesso disponível. Não converter um padrão observado em poucos artigos em obrigação universal. Nunca alegar conhecer padrões ou preferências de um periódico sem consulta efetiva.
 
 ## Tornar contribuição reconhecível
 
@@ -26,7 +77,22 @@ Não inventar lacuna absoluta ou mecanismo. Quando a tarefa autoriza desenvolvim
 
 Identificar o que um leitor não especializado precisa saber sobre instituições, categorias, período e condições locais. Explicar com base disponível ou informação verificada. Mover contextualização existente antes de acrescentar novos fatos.
 
+Elementos que podem exigir breve explicação conforme o objeto. Estrutura federativa, instituições, sistema político, legislação, programas públicos, contexto eleitoral, categorias administrativas, particularidades históricas e termos institucionais.
+
+Não inserir explicação enciclopédica nem presumir que o leitor internacional desconhece tudo sobre o país. Não apresentar o caso brasileiro como periférico ou interessante apenas pela diferença em relação aos Estados Unidos ou à Europa. Não universalizar resultados locais nem retirar referências brasileiras ou latino-americanas pertinentes.
+
 Indicar por que o caso informa a pergunta, sem inventar motivo retrospectivo de seleção. Distinguir justificativa original do desenho de leitura teórica proposta após a análise.
+
+Relações possíveis entre um caso situado e um debate amplo.
+
+- Informa um problema teórico.
+- Permite examinar condições de aplicação de um conceito.
+- Documenta variação institucional.
+- Qualifica uma interpretação estabelecida.
+- Oferece evidência sobre um processo.
+- Apresenta trajetória historicamente situada.
+
+Usar apenas a relação sustentada pelo manuscrito. Não inventar justificativa retrospectiva de seleção do caso.
 
 Explicitar condições do alcance externo quando houver base. Não escrever que achados se aplicam a outros países sem demonstrar relação. Preservar a especificidade do caso quando ela constitui a contribuição.
 
@@ -52,7 +118,7 @@ Em artigo teórico, resumir problema e argumento; em estudo empírico, represent
 
 Quando existirem resumo e abstract, conferir equivalência de pergunta, abordagem, achados ou argumento, contribuição e limites contra o corpo. Corrigir divergência resolvida pelo corpo no escopo autorizado; se as versões conflitam sem base decisiva, localizar o conflito.
 
-Calibrar a proposição, não apenas o verbo. “A tabela mostra uma associação” pode ser exato; “a associação demonstra causalidade” não ganha sustentação por escolha estilística. Não enfraquecer fatos documentados com cautela ritual nem elevar interpretação a resultado comprovado.
+Para calibrar a força das proposições, a escolha de verbos e a coerência entre resumo, abstract, introdução e conclusão, seguir [calibração de afirmações](calibracao-afirmacoes.md).
 
 Verificar o papel de cada seção no percurso do leitor, sem exigir uma frase de importância no final de todas elas. Explicar contexto local necessário sem inventar função comparativa, motivo de seleção ou mecanismo ausente.
 

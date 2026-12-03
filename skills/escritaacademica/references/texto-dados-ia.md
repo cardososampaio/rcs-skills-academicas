@@ -27,3 +27,5 @@ Não inventar validação, prompts, decisões de codificação, métricas ou an�
 ## Uso na escrita
 
 Redigir somente procedimentos documentados e resultados disponíveis. Quando falta informação, registrar consulta precisa ao autor fora da prosa, sem substituir lacuna por procedimento convencional.
+
+Quando conclusões do texto dependem do desempenho de operações automatizadas ou classificadores, usar o mapa de afirmações em [calibração de afirmações](calibracao-afirmacoes.md).

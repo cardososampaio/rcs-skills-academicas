@@ -44,3 +44,11 @@ Não afirmar que comportamento foi testado porque os casos existem. Não afirmar
 Conferir se cada recurso resolve decisão não atendida pelo núcleo. Não acrescentar dependências, APIs ou agente especializado obrigatório apenas porque estão disponíveis. Conservar caminho textual para uso sem ferramentas. Atualizar links e metadados ao reorganizar arquivos.
 
 O pacote deve continuar sendo uma única skill instalável a partir de sua pasta. Instruções, recursos e scripts usam caminhos relativos. Não incluir caminhos da máquina de desenvolvimento, chaves, logs com material confidencial ou saídas temporárias.
+
+## Comparação entre versões e limites de verificadores
+
+Os casos novos acrescentados na versão 1.2.0 existem em `assets/casos-avaliacao.json`, mas não foram executados. Nunca declarar melhora de desempenho sem execução efetiva e comparação documentada.
+
+Para comparar versões da skill, usar preferência pareada e cega entre saídas da versão anterior e da versão atual, acompanhada de justificativa por critério. Critérios sugeridos. Problema e interlocução, contribuição reconhecível, correspondência entre resumo e corpo, calibração de afirmações, especificidade e fidelidade ao material. Nunca converter essa comparação interna em nota ou escore entregue ao usuário final.
+
+Um verificador que a própria skill usa para revisar o texto não serve como evidência independente de qualidade, porque a skill é ajustada para satisfazê-lo.

@@ -164,3 +164,5 @@ Para argumento normativo, identificar a passagem de premissas para conclusão. T
 Exemplo de treinamento. Dados sobre atendimento automatizado podem informar custos e consequências. Não derivam, sozinhos, que eficiência deva prevalecer sobre direito de contestação. Essa escolha exige princípio normativo que o texto precisa justificar.
 
 Para análise histórica, distinguir o que a fonte registra, a finalidade de seu registro e a interpretação posterior. Ausência no arquivo pode refletir preservação incompleta. Não preencher lacunas documentais com narrativa plausível.
+
+Para ajustar força e escopo de proposições conceituais, normativas e históricas, consultar [calibração de afirmações](calibracao-afirmacoes.md).

@@ -109,7 +109,7 @@ Mais informativo.
 
 "Os estudos sobre X explicam principalmente A, enquanto os mecanismos B e C permanecem pouco testados em contextos de D."
 
-A segunda formulação ainda exige base bibliográfica, mas informa qual é o problema.
+A segunda formulação ainda exige base bibliográfica, mas informa qual é o problema. Para posicionar o estudo diante dos interlocutores mais próximos, consultar [roteamento retórico](roteamento-retorico.md). Para redigir a questão sem alegar ausência absoluta de pesquisas, aplicar o movimento "Formular uma questão aberta" em [movimentos retóricos](movimentos-retoricos.md).
 
 ## 8. Alegação de consenso
 

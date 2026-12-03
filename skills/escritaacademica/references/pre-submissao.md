@@ -8,7 +8,7 @@ Usar na revisão substantiva de manuscrito completo, especialmente para submiss�
 
 Identificar pergunta ou problema, contribuição reivindicada, abordagem, material disponível, resposta e alcance. Verificar as ligações entre esses elementos conforme o gênero. Em teoria, examinar premissas, conceitos e derivação; em projeto, distinguir atividades previstas de pesquisa realizada.
 
-Para uma ligação material, distinguir sustentação explícita, relação recuperável com o material, incoerência, informação não localizada, não verificável e não aplicável. Não exigir hipótese ou resultado empírico para preencher um modelo. Antes de alegar ausência, verificar as partes onde a informação poderia estar.
+Para uma ligação material, distinguir sustentação explícita, relação recuperável com o material, incoerência, informação não localizada, não verificável e não aplicável. Não exigir hipótese ou resultado empírico para preencher um modelo. Antes de alegar ausência, verificar as partes onde a informação poderia estar. Usar o inventário de [planejamento de manuscrito](planejamento-manuscrito.md) e o mapa de afirmações de [calibração de afirmações](calibracao-afirmacoes.md) nas afirmações centrais.
 
 Uma síntese breve do que o trabalho pergunta, faz e acrescenta ajuda a localizar problemas, mas não exige número fixo de frases. Não inventar um destinatário ou uma contribuição para completar a síntese.
 

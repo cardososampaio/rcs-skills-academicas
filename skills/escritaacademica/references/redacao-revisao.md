@@ -4,7 +4,7 @@
 
 Ler materiais e identificar origem, estado e cobertura. Distinguir notas de leitura, resultados, planos e ideias. Não converter notas soltas em entrevistas ou posições de fonte.
 
-Planejar proporcionalmente. Para parágrafo, localizar ideia e sustentação. Para seção, definir função e sequência. Para manuscrito, mapear problema, argumento, materiais e dependências. Redigir o produto pedido, sem substituir escrita por instruções sobre como escrever.
+Planejar proporcionalmente. Para parágrafo, localizar ideia e sustentação. Para seção, definir função e sequência. Em redação de manuscrito ou seção complexa, usar [planejamento de manuscrito](planejamento-manuscrito.md) e [roteamento retórico](roteamento-retorico.md) antes de redigir. Em trecho delimitado, não usar esses módulos. Redigir o produto pedido, sem substituir escrita por instruções sobre como escrever.
 
 Desenvolver articulação intelectual quando solicitada, sem exigir que cada frase exista nas notas. Identificar decisões que redefinem a tese do autor e propostas dependentes de fundamento ausente.
 
@@ -68,7 +68,7 @@ Preparar resposta após alterações ou identificar ações planejadas. Conferir
 
 Comparar mentalmente versão curta e original. Para manuscrito reestruturado ou desenvolvido, registrar movimentos e adições, sobretudo decisões substantivas e novas fontes. Usar controle de alterações quando disponível e solicitado.
 
-Para cada mudança substantiva, conservar registro recuperável de localização, natureza, base que a sustenta e eventual decisão pendente. Distinguir mudança realizada de proposta. Não cadastrar cada ajuste de concordância. Rótulos como redação, argumento ou verificação podem ajudar um relatório, mas não entram na prosa acadêmica nem substituem a justificativa.
+Para cada mudança substantiva, conservar registro recuperável de localização, natureza, base que a sustenta e eventual decisão pendente. Distinguir mudança realizada de proposta. Não cadastrar cada ajuste de concordância. Rótulos como redação, argumento ou verificação podem ajudar um relatório, mas não entram na prosa acadêmica nem substituem a justificativa. Quando um registro estruturado de alterações for pedido ou necessário, consultar [modelos opcionais](../assets/modelos.md).
 
 Não exigir relatório visível em toda tarefa. Diante de pedido de texto apenas, entregar versão e somente pendência material que não pode ficar oculta.
 
