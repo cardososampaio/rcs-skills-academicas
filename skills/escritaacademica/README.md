@@ -10,6 +10,10 @@ O núcleo preserva argumento, dados, citações, conceitos, qualificadores e voz
 
 A skill não impõe IMRaD, hipóteses, saturação, acordo entre codificadores ou outros critérios incompatíveis com o desenho do trabalho. Pesquisa externa, múltiplos agentes e ferramentas auxiliares não são exigidos por padrão.
 
+## O que muda na versão 1.3.0
+
+A versão 1.3.0 permite usar um mapa de evidências recebido da busca acadêmica ou do fichamento acadêmico como base da calibração de afirmações. O mapa segue o contrato comum do repositório, em `references/contrato-mapa-evidencias.md`, e a skill ajusta a força de cada afirmação à situação registrada, sustentada, disputada, contradita ou sem resolução, contando o apoio pela evidência subjacente e não pelo número de citações. Um caso comportamental novo foi acrescentado, totalizando 40 cenários. O caso ainda não foi executado e não há medição de desempenho entre versões.
+
 ## O que muda na versão 1.2.0
 
 A versão 1.2.0 acrescenta cinco módulos operacionais voltados ao planejamento de manuscrito, roteamento retórico, calibração de afirmações, movimentos retóricos e desenvolvimento de discussão, contribuição e conclusão. O núcleo passa a organizar as tarefas em três fluxos distintos (operação delimitada, operação substantiva e preparação internacional como camada complementar) e explicita uma ordem de precedência entre integridade científica, pedido do usuário, fidelidade aos materiais, requisitos editoriais e escolhas retóricas. Os módulos de gêneros e seções, internacionalização, tradução, argumentação, auditoria e avaliação foram ampliados com procedimentos concretos, sem impor fórmulas fixas nem listas universais de palavras proibidas ao texto do usuário. Um banco de 25 exemplos didáticos sintéticos foi criado em `assets/exemplos-retoricos/`, acompanhado de onze modelos opcionais novos em `assets/modelos.md`. Sete casos novos foram acrescentados a `assets/casos-avaliacao.json`, totalizando 39 cenários comportamentais. Os casos novos ainda não foram executados e não há medição de desempenho que comprove ganho empírico entre versões.
@@ -65,6 +69,6 @@ A skill não autoriza inventar dados, referências, páginas, citações, proced
 
 ## Citação
 
-> Sampaio, Rafael Cardoso. *Escrita Acadêmica*. Skill para agentes de IA. Versão 1.2.0. 2026.
+> Sampaio, Rafael Cardoso. *Escrita Acadêmica*. Skill para agentes de IA. Versão 1.3.0. 2026.
 
 Licença MIT conforme o arquivo LICENSE da raiz do repositório.

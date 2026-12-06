@@ -3,6 +3,7 @@
 import importlib.util
 import json
 from pathlib import Path
+import re
 import shutil
 import tempfile
 import unittest
@@ -40,7 +41,9 @@ class PackageTests(unittest.TestCase):
 
     def test_version_disagrees(self):
         path = self.root / "CITATION.cff"
-        path.write_text(path.read_text(encoding="utf-8").replace('version: "2.1.0"', 'version: "2.0.0"'), encoding="utf-8")
+        text = path.read_text(encoding="utf-8")
+        current = re.search(r'version: "([0-9]+\.[0-9]+\.[0-9]+)"', text).group(1)
+        path.write_text(text.replace(f'version: "{current}"', 'version: "0.0.0"'), encoding="utf-8")
         self.assertTrue(checker.inspect(self.root))
 
     def test_invalid_cases(self):

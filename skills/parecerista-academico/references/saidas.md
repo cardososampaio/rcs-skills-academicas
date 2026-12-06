@@ -7,8 +7,9 @@ Usar a ordem abaixo quando não houver formulário específico.
 1. **Síntese do estudo:** pergunta, proposta, desenho e conclusão efetivamente apresentados, sem ampliá-los.
 2. **Forças demonstradas:** apenas qualidades sustentadas e localizáveis, sem quantidade obrigatória.
 3. **Problemas por gravidade:** estrutural, principal reparável e secundário. Cada apontamento contém evidência/localização, consequência e correção proporcional. Nos dois primeiros grupos, incluir viabilidade e dependências.
-4. **Limites de verificação:** materiais não examinados ou inacessíveis e o efeito sobre a avaliação. Não apresentar “não verificável” como falha comprovada.
-5. **Síntese avaliativa:** o que a avaliação sustenta e quais questões centrais permanecem. Sem nota ou previsão de aceite.
+4. **Nota de verificação:** para cada afirmação central, a estrutura de [verificação de afirmações](verificacao.md), com checagens realizadas, ponteiros e veredito qualitativo. Em revisões de literatura, a tabela pode seguir as colunas do [contrato do mapa de evidências](contrato-mapa-evidencias.md).
+5. **Limites de verificação:** materiais não examinados ou inacessíveis, checagens não tentadas com o motivo, e o efeito sobre a avaliação. Checagem não tentada não se confunde com checagem que falhou. Não apresentar “não verificável” como falha comprovada.
+6. **Síntese avaliativa:** o que a avaliação sustenta e quais questões centrais permanecem. Sem nota ou previsão de aceite.
 
 Na avaliação solicitada para um editor, entregar dois blocos separados: **Parecer aos autores**, com os itens acima, e **Recomendação confidencial ao editor**. Usar as categorias do formulário fornecido; na ausência delas, recomendar aceite, revisão menor, revisão maior ou rejeição apenas quando a cobertura permitir, justificando pelos problemas demonstrados. Quando faltar cobertura decisiva, declarar impossibilidade de recomendação conclusiva.
 
@@ -16,11 +17,11 @@ Não incluir no bloco confidencial uma crítica científica decisiva escondida d
 
 ## Avaliação focal
 
-Entregar escopo e materiais examinados; achados fundamentados no foco solicitado; ações e viabilidade; limites. Ler o contexto que possa alterar o julgamento. Não produzir parecer completo ou recomendação editorial global a partir de uma avaliação focal.
+Entregar escopo e materiais examinados; achados fundamentados no foco solicitado; ações e viabilidade; limites. Incluir nota de verificação apenas para as afirmações dentro do foco. Ler o contexto que possa alterar o julgamento. Não produzir parecer completo ou recomendação editorial global a partir de uma avaliação focal.
 
 ## Reavaliação
 
-Identificar quais versões e comentários foram comparados. Para cada problema anterior, informar **resolvido**, **parcialmente resolvido**, **pendente** ou **não verificável**, com localização na nova versão e evidência. Conferir a carta contra o manuscrito.
+Identificar quais versões e comentários foram comparados. Reverificar as afirmações centrais que receberam veredito **contradita**, **precisa de revisão** ou **sem resolução** na rodada anterior, com as mesmas checagens ou com checagem equivalente. Para cada problema anterior, informar **resolvido**, **parcialmente resolvido**, **pendente** ou **não verificável**, com localização na nova versão e evidência. Conferir a carta contra o manuscrito.
 
 Examinar efeitos das mudanças nas conclusões e demais partes dependentes. Registrar novos problemas apenas quando demonstrados, distinguindo regressão introduzida de questão previamente não observada. Não presumir que concordância verbal na carta resolveu o problema. Reconciliar a recomendação com o conjunto atualizado.
 

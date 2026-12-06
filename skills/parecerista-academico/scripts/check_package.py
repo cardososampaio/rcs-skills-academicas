@@ -19,6 +19,7 @@ REQUIRED = {
     "references/teoria.md", "references/estudos-caso.md",
     "references/texto-dados-ia.md", "references/internacionalizacao.md",
     "references/viabilidade.md", "references/saidas.md", "references/avaliacao.md",
+    "references/verificacao.md", "references/contrato-mapa-evidencias.md",
 }
 
 

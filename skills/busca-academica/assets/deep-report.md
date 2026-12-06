@@ -35,6 +35,10 @@
 
 [Avaliar critérios adequados a cada desenho. Não equiparar citações ou volume de documentos à qualidade.]
 
+## Mapa de evidências
+
+[Inserir a tabela de `mapa_evidencias.csv` ou, quando longa, um resumo por afirmação com situação (sustentada, disputada, contradita, sem resolução), apoio independente e lacuna principal. O texto das afirmações deve coincidir com o do relatório.]
+
 ## Tendências e primeiras interpretações
 
 [Distinguir tendências observadas nos dados, interpretação do agente e hipóteses que exigem leitura adicional.]
@@ -52,6 +56,6 @@
 
 ## Arquivos da pesquisa
 
-[Links para CSV, BibTeX, matriz, dados das figuras e registro de busca.]
+[Links para CSV, BibTeX, matriz, mapa de evidências, dados das figuras e registro de busca.]
 
 [Ao responder ao usuário, oferecer PDFs conforme a skill.]

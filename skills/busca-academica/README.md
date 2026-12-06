@@ -1,10 +1,10 @@
 # Busca Acadêmica
 
-Skill para buscar, verificar e revisar literatura acadêmica com prioridade à pesquisa brasileira e capacidade de pesquisa internacional. O ponto de entrada é [`SKILL.md`](SKILL.md).
+Skill para buscar, verificar e revisar literatura acadêmica com prioridade à pesquisa brasileira e capacidade de pesquisa internacional. Depois da recuperação, a skill constrói um mapa de evidências que liga cada afirmação consequente da revisão às fontes que a apoiam, contradizem ou não sustentam, com localizador recuperável. O ponto de entrada é [`SKILL.md`](SKILL.md).
 
 ## Modos de uso
 
-O modo simples entrega revisão breve, referências, CSV e BibTeX. O modo aprofundado define o recorte com o usuário quando necessário e produz relatório com 2.000 a 5.000 palavras analíticas, resumo executivo, tabela resumo, estado da arte, avaliação inicial da robustez, tendências e até 20 referências destacadas. A bibliografia completa e os anexos ficam fora dessa contagem.
+O modo simples entrega revisão breve, referências, CSV e BibTeX, e um mapa de evidências compacto quando a revisão faz afirmações comparativas, causais, de tendência ou de consenso. O modo aprofundado define o recorte com o usuário quando necessário e produz relatório com 2.000 a 5.000 palavras analíticas, resumo executivo, tabela resumo, estado da arte, avaliação inicial da robustez, tendências, mapa de evidências completo em `mapa_evidencias.csv`, validado pela auditoria, e até 20 referências destacadas. A bibliografia completa e os anexos ficam fora dessa contagem.
 
 Os artigos de periódicos e artigos de revisão têm prioridade. Trabalhos de congressos e capítulos precisam ser recuperados em bases acadêmicas e fazer parte do recorte. BDTD é consultada somente mediante pedido explícito. O download de PDFs é oferecido ao final e exige aceite.
 
@@ -21,7 +21,7 @@ O pacote mantém o conjunto de registros recuperados nas exportações, com sele
 ## Arquivos da skill
 
 - `SKILL.md` contém os fluxos e as regras de execução
-- `references/` contém orientações sobre fontes, integrações, qualidade, relatório aprofundado, BDTD e easyScieloPack
+- `references/` contém orientações sobre fontes, integrações, qualidade, relatório aprofundado, mapa de evidências, BDTD e easyScieloPack
 - `assets/` contém modelos de plano, registros e relatórios
 - `scripts/` contém busca, importação, consolidação, enriquecimento, exportação, gráficos e auditoria
 - `tests/` contém testes automatizados com exemplos explicitamente sintéticos
@@ -45,7 +45,7 @@ Para um diagnóstico pequeno de acesso às bases
 python scripts/academic_search.py doctor --out diagnostico
 ```
 
-Na versão 1.1.0, os 89 testes passaram em Windows com Python 3.14.
+Na versão 1.2.0, os 100 testes passaram em Linux com Python 3.13, incluindo 10 testes novos do contrato do mapa de evidências. Na versão 1.1.0, os 89 testes passaram em Windows com Python 3.14.
 
 Na preparação da versão 1.0.0, os 75 testes passaram, inclusive na cópia descompactada do pacote. Foram realizados testes de busca em OpenAlex, DOAJ, Crossref e Semantic Scholar, de enriquecimento por DOI e um uso independente com registros fornecidos. O acesso direto à SciELO retornou bloqueio neste ambiente e foi registrado como tal.
 
@@ -62,7 +62,7 @@ Mudanças no modo de procurar alteram os resultados mesmo quando a literatura é
 
 Disponibilidade, cotas, credenciais e esquemas das bases podem mudar. A skill distingue falhas, bloqueios, truncamento e recuperação vazia. Um relatório aprofundado não é automaticamente uma revisão sistemática. Os gráficos descrevem os documentos recuperados e selecionados, sem estimar toda a produção do campo.
 
-Os scripts não substituem a triagem, a conferência das referências nem a análise do agente. A auditoria verifica consistência e estrutura, sem demonstrar que as conclusões científicas estão sustentadas. Resumos, trechos e textos integrais devem ser identificados pelo nível efetivo de leitura.
+Os scripts não substituem a triagem, a conferência das referências nem a análise do agente. A auditoria verifica consistência e estrutura, sem demonstrar que as conclusões científicas estão sustentadas. A auditoria do mapa de evidências impõe seu contrato, por exemplo bloqueando apoio de registros lidos só em metadados, fontes fora do corpus e evidência sem localizador, mas não verifica se o trecho citado de fato sustenta a afirmação. Resumos, trechos e textos integrais devem ser identificados pelo nível efetivo de leitura.
 
 ## Citação e licença
 

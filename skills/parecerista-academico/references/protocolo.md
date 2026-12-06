@@ -4,6 +4,7 @@
 
 - Mapa, lentes e evidências
 - Ausências e consistência
+- Verificação das afirmações centrais
 - Teste adversarial e melhor defesa
 - Reconciliação, gravidade e calibração
 - Armadilhas de avaliação
@@ -246,6 +247,14 @@ Aplique os critérios gerais e os módulos pertinentes indicados no arquivo prin
 
 Use somente os módulos pertinentes ao tipo de manuscrito.
 
+## Etapa H2. Verificar as afirmações centrais
+
+Execute o módulo de [verificação de afirmações](verificacao.md) depois da avaliação por seção e antes do stress test adversarial.
+
+Selecione as afirmações sem as quais a conclusão não se sustenta. Para cada uma, registre a reformulação precisa, a evidência inspecionada, as checagens realizadas, as não tentadas, as que falharam, a explicação alternativa testada e o veredito.
+
+Os vereditos entram na Etapa K como itens da avaliação normal. Uma afirmação contradita ou que precisa de revisão gera crítica candidata com a checagem como evidência. Uma afirmação sem resolução gera pergunta aos autores ou limite de verificação.
+
 ## Etapa I. Executar o stress test adversarial
 
 Execute esta etapa apenas depois da avaliação normal.
@@ -265,6 +274,8 @@ Esse contra-argumento deve ser compatível com as evidências disponíveis.
 Não invente literatura contrária sem pesquisa externa autorizada.
 
 ### Teste adversarial 2. Explicação alternativa
+
+Para afirmações centrais já verificadas na Etapa H2, reutilize o teste de explicação alternativa daquela etapa e não o repita aqui. Aplique este teste às demais conclusões relevantes.
 
 Pergunte se os mesmos dados admitem uma explicação alternativa plausível.
 
@@ -359,7 +370,7 @@ Cada crítica deve ser reconsiderada independentemente das decisões tomadas sob
 
 ## Etapa K. Reconciliação
 
-Compare a avaliação normal com o stress test adversarial.
+Compare a avaliação normal, incluídos os vereditos da Etapa H2, com o stress test adversarial.
 
 Produza internamente uma lista única de problemas sobreviventes.
 

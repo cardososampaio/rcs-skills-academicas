@@ -9,6 +9,7 @@ Garantir que cada afirmação central do manuscrito corresponda à natureza, à 
 - Tipos de afirmação
 - Procedimento de calibração
 - Mapa de afirmações
+- Mapa de evidências recebido
 - Exemplos contrastivos
 - Verbos e modalidade em português e inglês
 - Quando a afirmação não tem sustentação
@@ -77,6 +78,18 @@ Em textos extensos ou revisões substantivas, organizar internamente um mapa ape
 Regra de coerência. Título, resumo, abstract, introdução e conclusão devem afirmar a mesma proposição com a mesma força. Se divergirem entre si, alinhar pelo corpo do manuscrito. Se o próprio corpo contiver conflito sem resolução, localizar a divergência e não escolher uma versão por conta própria.
 
 O mapa de afirmações é instrumento interno. Mostrar ao usuário somente quando ele pedir ou quando uma decisão material depender de sua escolha.
+
+## Mapa de evidências recebido
+
+Quando o usuário fornecer `mapa_evidencias.csv` ou tabela equivalente produzida pela busca acadêmica, pelo fichamento acadêmico ou por outra fonte com as colunas de [`contrato-mapa-evidencias.md`](contrato-mapa-evidencias.md), usar o mapa como base do mapa de afirmações em vez de reconstruí-lo.
+
+- Preservar `claim_id`, `source_id` e `locator`. Não converter o identificador da fonte em referência sem conferir que ele corresponde à entrada bibliográfica fornecida.
+- Derivar o estado da afirmação a partir da situação definida no contrato e ajustar a formulação pela tabela de formulação compatível do contrato.
+- Linha apoiada só por `abstract` sustenta apenas o que o resumo declara, e a redação atribui o achado ao estudo.
+- Afirmação disputada aparece com as posições e seus métodos. Afirmação contradita sai do texto ou é reformulada. Afirmação sem resolução vira hipótese, pergunta ou lacuna declarada.
+- Contar o apoio pelo número de `evidence_group` distintos. Duas citações do mesmo estudo não autorizam formulação de consenso.
+- Quando o texto do usuário afirmar algo mais forte que o mapa, ajustar a formulação e registrar a mudança entre as alterações substantivas. Quando a afirmação não constar do mapa, tratá-la como afirmação sem base conhecida e seguir a seção seguinte.
+- Não alterar o mapa recebido. Se uma linha parecer incorreta, apontar a linha e o motivo como pendência.
 
 ## Exemplos contrastivos
 
