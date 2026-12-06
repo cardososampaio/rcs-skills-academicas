@@ -90,9 +90,18 @@ FORMATOS_PARA_BAIXAR = (
 )
 
 
+EXTENSOES_TEXTO = {
+    ".md", ".txt", ".csv", ".tsv", ".json", ".xml", ".yaml", ".yml", ".ini", ".config", ".utf8",
+    ".html", ".htm", ".log", ".py", ".js", ".mjs", ".cjs", ".ts", ".mts", ".sh", ".bash", ".cff", "",
+}
+
+
 def conteudo(arquivo):
-    """Bytes do arquivo com fim de linha LF, como no repositório."""
-    return arquivo.read_bytes().replace(b"\r\n", b"\n")
+    """Texto com fim de linha LF, como no repositório; binários intactos."""
+    dados = arquivo.read_bytes()
+    if arquivo.suffix.lower() in EXTENSOES_TEXTO:
+        return dados.replace(b"\r\n", b"\n")
+    return dados
 
 
 def empacotar(pasta, saida, com_pasta=False, sufixo=""):
