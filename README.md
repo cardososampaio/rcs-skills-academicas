@@ -89,8 +89,7 @@ Coleção na versão 1.5.0, de 6 de dezembro de 2026. O que mudou em cada skill 
 - A Busca Acadêmica tem 100 testes automatizados, todos aprovados em Linux com Python 3.13.
 - Parecerista e Escrita têm verificadores de integridade do pacote, aprovados.
 - Um teste da raiz, `tests/test_contrato_mapa.py`, confere que o contrato do mapa de evidências é idêntico nas quatro skills que o usam.
-- Os casos de comportamento em `assets/casos-avaliacao.json` descrevem o que se espera das skills, mas os casos mais recentes ainda não foram executados com modelo. Não há medição que comprove ganho de qualidade entre versões.
-- A instalação não foi testada em todas as plataformas listadas no tutorial.
+
 
 ## Estrutura do repositório
 
