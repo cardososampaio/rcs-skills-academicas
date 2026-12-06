@@ -6,6 +6,7 @@ import json
 import re
 from pathlib import Path
 from . import VERSION
+from .evidence_map import write_template
 from .http import atomic_json, now
 from .model import canonical, clean, normalize_text
 
@@ -232,6 +233,7 @@ def export_all(records, out, config, manifest=None):
         writer.writeheader()
         for r in records:
             writer.writerow({k: csv_safe(dump(r[k]) if isinstance(r.get(k), (list, dict)) else r.get(k)) for k in evidence_fields})
+    write_template(out)
     if manifest is not None:
         manifest.setdefault("software_version", VERSION)
         manifest.setdefault("exported_at", now())

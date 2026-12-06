@@ -45,7 +45,7 @@ Os SVGs são figuras exatas e portáveis. Cada figura tem dados em CSV. Se o amb
 
 Incluir todas as referências únicas encontradas, no estilo escolhido e com URLs. Manter a separação entre documentos usados na revisão e registros recuperados fora do escopo. Todos permanecem nas exportações, com motivos e estados.
 
-Finalizar revisão, CSV, BibTeX, JSON, CSL JSON, matriz de evidências, figuras e dados, manifesto e pendências. O pedido de PDFs vem depois dessas entregas.
+Finalizar revisão, CSV, BibTeX, JSON, CSL JSON, matriz de evidências, `mapa_evidencias.csv` auditado, figuras e dados, manifesto e pendências. O pedido de PDFs vem depois dessas entregas.
 
 ## Desenhos especiais
 

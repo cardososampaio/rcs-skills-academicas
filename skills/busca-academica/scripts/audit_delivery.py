@@ -9,6 +9,7 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 from academic_core.http import atomic_json
 from academic_core.model import normalize_text
+from academic_core.evidence_map import MAP_FILE, validate_map
 
 def marked(text, name):
     match = re.search(r"<!--\s*" + name + r":start\s*-->(.*?)<!--\s*" + name + r":end\s*-->", text, re.S)
@@ -72,6 +73,12 @@ def audit(directory, report=None, mode="simple", insufficient_reason=""):
         if r.get("selection") == "included" and any(not reason.endswith("unverified") for reason in r.get("eligibility_checks", [])):
             errors.append("included_record_outside_configured_scope " + r["record_id"])
     stats.update(records=len(records), included=sum(r.get("selection") == "included" for r in records), missing_year=sum(not r.get("year") for r in records))
+    map_path = directory / MAP_FILE
+    if map_path.exists():
+        map_errors, map_warnings, map_stats = validate_map(map_path, records, require_claims=(mode == "deep"))
+        errors.extend(map_errors); warnings.extend(map_warnings); stats["evidence_map"] = map_stats
+    elif mode == "deep":
+        errors.append("missing_file " + MAP_FILE)
     if report:
         text = Path(report).read_text(encoding="utf-8")
         if re.search(r"\[(?:preencher|inserir|Escrever|Título descritivo|Tema da busca)", text, re.I):
@@ -126,7 +133,7 @@ def audit(directory, report=None, mode="simple", insufficient_reason=""):
             if insufficient_reason:
                 warnings.append("incomplete_deep_investigation " + insufficient_reason)
     return {"ok": not errors, "errors": errors, "warnings": warnings, "stats": stats, "insufficient_reason": insufficient_reason,
-            "limit": "Structural checks do not verify claim support, thematic classification or style compliance"}
+            "limit": "Structural checks do not verify that a source really supports a claim, thematic classification or style compliance; the evidence map check only enforces its contract"}
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)

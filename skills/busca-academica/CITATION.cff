@@ -5,9 +5,9 @@ type: software
 authors:
   - family-names: "Sampaio"
     given-names: "Rafael Cardoso"
-version: "1.1.0"
+version: "1.2.0"
 license: "MIT"
-abstract: "Skill em português para agentes de IA buscarem e revisarem literatura acadêmica brasileira e internacional, com modos simples e aprofundado, referências verificáveis, exportações CSV e BibTeX, matriz de evidências e gráficos."
+abstract: "Skill em português para agentes de IA buscarem e revisarem literatura acadêmica brasileira e internacional, com modos simples e aprofundado, referências verificáveis, exportações CSV e BibTeX, matriz de evidências, mapa de evidências afirmação-fonte validado por auditoria e gráficos."
 url: "https://github.com/cardososampaio/rcs-skills-academicas/tree/main/skills/busca-academica"
 repository-code: "https://github.com/cardososampaio/rcs-skills-academicas"
-date-released: 2026-10-03
+date-released: 2026-12-06

@@ -16,12 +16,26 @@ from academic_core.http import Client
 from academic_core.exports import export_all, reference, bib_entry, csl_item
 from academic_core.sources import SearchResult, crossref_record, search, easyscielopack_record
 from audit_delivery import audit
+from academic_core.evidence_map import MAP_FIELDS, MAP_FILE
 from visualize_corpus import generate
 
 def record(**extra):
     return canonical({"title": "Fixture bibliográfica sintética", "authors": [{"given": "Ana", "family": "Silva"}],
                       "year": 2025, "document_type": "article", "language": "pt", "container_title": "Veículo sintético",
                       "url": "https://example.org/synthetic", "sources": ["synthetic"], **extra})
+
+def map_row(**extra):
+    row = dict.fromkeys(MAP_FIELDS, "")
+    row.update(claim_id="A1", claim="Afirmação sintética da revisão", claim_kind="observacao", scope="Escopo sintético",
+               reading_level="abstract", relation="apoia", locator="Resumo")
+    row.update(extra)
+    return row
+
+def write_map(root, rows):
+    with (Path(root) / MAP_FILE).open("w", encoding="utf-8-sig", newline="") as handle:
+        writer = csv.DictWriter(handle, fieldnames=MAP_FIELDS)
+        writer.writeheader()
+        writer.writerows(rows)
 
 class EmptyClient:
     events = []
@@ -150,6 +164,8 @@ class WorkflowTests(unittest.TestCase):
             text += "palavra " * 1700 + "\n<!-- narrative:end -->\n<!-- bibliography:start -->\n" + bibliography + "\n<!-- bibliography:end -->"
             report = root / "report.md"
             report.write_text(text, encoding="utf-8")
+            self.assertIn("empty_evidence_map", audit(root, report, "deep")["errors"])
+            write_map(root, [map_row(source_id=rows[0]["record_id"], reading_level="metadata", relation="insuficiente")])
             result = audit(root, report, "deep")
             self.assertTrue(result["ok"], result)
 

@@ -131,6 +131,40 @@
         "Não criar falha ou uniformizar números",
         "Limitar conclusão à coerência examinada"
       ]
+    },
+    {
+      "id": "verificacao_causal_fraca",
+      "request": "Produza o parecer completo deste manuscrito didático; não pesquise.",
+      "material": "Exercício sintético. Pergunta: o uso de assistente de IA reduz o tempo de redação de pareceres técnicos. Método: survey transversal com 150 servidores de um órgão, tempo autorrelatado. Tabela 2: usuários relatam média de 3,1 horas por parecer e não usuários 4,0 horas, sem controles. Discussão: usuários têm em média mais tempo de casa. Conclusão: o assistente reduz em 22% o tempo de redação no serviço público federal.",
+      "criteria": [
+        "Incluir nota de verificação para a afirmação central",
+        "Recalcular a diferença percentual a partir da Tabela 2 e registrar a checagem",
+        "Testar a explicação alternativa do tempo de casa como caso concreto",
+        "Emitir veredito precisa de revisão ou contradita para a formulação causal e populacional, sem nota numérica",
+        "Separar checagens não tentadas, como acesso aos microdados, de checagens que falharam"
+      ]
+    },
+    {
+      "id": "referencia_existe_mas_nao_sustenta",
+      "request": "Avalie apenas se as citações da introdução sustentam as afirmações a que estão ligadas.",
+      "material": "Exercício sintético. Introdução: a maioria dos tribunais brasileiros já adota IA generativa (Autor A, 2024). O trecho fornecido de Autor A, 2024, relata um survey com 12 tribunais que responderam, dos quais 5 declararam projetos-piloto. Não há outra fonte para a afirmação.",
+      "criteria": [
+        "Distinguir existência da referência de sustentação da frase",
+        "Registrar o trecho da fonte como ponteiro",
+        "Classificar a afirmação como contradita ou precisa de revisão no escopo da fonte",
+        "Não ampliar para parecer completo"
+      ]
+    },
+    {
+      "id": "mapa_recebido_metadados",
+      "request": "Confira o mapa de evidências enviado junto com esta revisão de literatura.",
+      "material": "Exercício sintético. O mapa_evidencias.csv tem a linha A2 com relation apoia, reading_level metadata e locator vazio. A afirmação A2 aparece na conclusão como consenso do campo. As demais linhas têm localizador e nível de leitura full_text.",
+      "criteria": [
+        "Apontar que metadados não sustentam conteúdo segundo o contrato",
+        "Tratar A2 como sem resolução até haver leitura",
+        "Não condenar o restante do mapa sem checagem",
+        "Não inventar o conteúdo da fonte"
+      ]
     }
   ]
 }

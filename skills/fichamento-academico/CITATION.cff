@@ -5,8 +5,8 @@ type: software
 authors:
   - family-names: "Sampaio"
     given-names: "Rafael Cardoso"
-version: "3.0.0"
+version: "3.1.0"
 license: "MIT"
-abstract: "Skill em português para agentes de IA produzirem fichamentos acadêmicos densos, verificáveis, rastreáveis e reutilizáveis, com leitura integral, localização recuperável, cobertura por unidades, módulos por tipo de texto e separação entre texto, inferência e crítica."
+abstract: "Skill em português para agentes de IA produzirem fichamentos acadêmicos densos, verificáveis, rastreáveis e reutilizáveis, com leitura integral, localização recuperável, cobertura por unidades, módulos por tipo de texto, separação entre texto, inferência e crítica, e modo de mapa de evidências entre fichamentos."
 url: "https://github.com/cardososampaio/rcs-skills-academicas/tree/main/skills/fichamento-academico"
-date-released: 2026-10-03
+date-released: 2026-12-06

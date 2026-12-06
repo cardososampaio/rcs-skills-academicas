@@ -400,6 +400,18 @@
         "Preservar o limite do corpus",
         "Não acrescentar contexto, contribuição ou checklist editorial"
       ]
+    },
+    {
+      "id": "mapa_evidencias_calibra_revisao",
+      "request": "Reescreva este parágrafo de revisão de literatura usando o mapa de evidências em anexo.",
+      "material": "Exercício sintético. Parágrafo: 'Há consenso de que a IA generativa reduz o tempo de elaboração de minutas (Almeida e Costa, 2024; Almeida e Costa, 2023), inclusive em minutas normativas.' Mapa: A1 apoia por R1 (full_text) e R3 (abstract), ambos com evidence_group almeida-2024; A2 sobre minutas normativas tem relation contradiz por R1, Discussão, p. 8.",
+      "criteria": [
+        "Não manter consenso com apoio independente igual a um",
+        "Atribuir o achado ao estudo com escopo",
+        "Retirar ou reformular a extensão a minutas normativas",
+        "Preservar as citações e não inventar fonte adicional",
+        "Registrar a mudança substantiva de força da afirmação"
+      ]
     }
   ]
 }

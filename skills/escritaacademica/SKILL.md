@@ -85,7 +85,7 @@ Usar para redação de artigo ou seção complexa, desenvolvimento argumentativo
 1. Ler integralmente os materiais fornecidos e, em revisão substantiva de manuscrito completo, realizar internamente o [diagnóstico proporcional](references/pre-submissao.md), sem bloquear partes independentes.
 2. Fazer o inventário das informações em [planejamento de manuscrito](references/planejamento-manuscrito.md).
 3. Escolher a estratégia argumentativa e o arco em [roteamento retórico](references/roteamento-retorico.md).
-4. Mapear as afirmações centrais em [calibração de afirmações](references/calibracao-afirmacoes.md).
+4. Mapear as afirmações centrais em [calibração de afirmações](references/calibracao-afirmacoes.md). Quando houver `mapa_evidencias.csv` da busca ou do fichamento, usá-lo como base, conforme o [contrato do mapa de evidências](references/contrato-mapa-evidencias.md).
 5. Organizar o percurso por função e gênero, conservando voz compatível com precisão e tradição disciplinar, sem impor extensão frasal, forma de parágrafo, quantidade de citações ou substituições automáticas.
 6. Redigir ou revisar com [movimentos retóricos](references/movimentos-retoricos.md), [gêneros e seções](references/generos-secoes.md) e [discussão e contribuição](references/discussao-contribuicao.md) quando pertinentes, produzindo o texto pedido em vez de recomendações.
 7. Realizar passagem global conferindo pergunta, argumento, método, análise, título, resumo e conclusão entre si, pois edição isolada de seções não equivale a revisão do conjunto.
@@ -138,6 +138,7 @@ A tabela indica recursos prioritários, não dependências obrigatórias. Ler o 
 | Afirmações centrais, abstract ou conclusão | [Calibração de afirmações](references/calibracao-afirmacoes.md) |
 | Discussão, contribuição ou conclusão | [Discussão e contribuição](references/discussao-contribuicao.md) |
 | Afirmações externas ou citações | [Integridade e fontes](references/integridade-fontes.md) |
+| Mapa de evidências fornecido | [Contrato do mapa de evidências](references/contrato-mapa-evidencias.md), [Calibração de afirmações](references/calibracao-afirmacoes.md) |
 | Síntese ou revisão bibliográfica | [Uso da literatura](references/literatura.md) |
 | Pesquisa qualitativa | [Pesquisa qualitativa](references/qualitativa.md) |
 | Pesquisa quantitativa | [Pesquisa quantitativa](references/quantitativa.md) |

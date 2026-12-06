@@ -1,13 +1,16 @@
 ---
 name: fichamento-academico
-version: 3.0.0
+version: 3.1.0
 description: >
   Skill para produzir fichamentos acadêmicos densos, verificáveis, rastreáveis
   e reutilizáveis de artigos, capítulos, livros, teses, relatórios e materiais
   equivalentes. Opera com leitura integral, cobertura por unidades, localização
   recuperável, separação entre texto, inferência e crítica, módulos por tipo de
   estudo e controle final contra fabricação de citações, páginas, dados,
-  métodos e referências.
+  métodos e referências. Com dois ou mais fichamentos sobre a mesma pergunta,
+  produz também um mapa de evidências entre fichamentos, que aponta para as
+  seções de cada fichamento e registra se cada fonte apoia, contradiz ou não
+  permite decidir cada afirmação.
 ---
 
 # Fichamento Acadêmico
@@ -514,6 +517,32 @@ Registre informação ausente, ilegível, incerta ou contraditória, referência
 
 Se não houver lacunas materiais, escreva `nenhuma lacuna material identificada`.
 
+## Modo mapa entre fichamentos
+
+Este modo é separado do fichamento individual e não altera sua estrutura. Usar quando o usuário pedir comparação, síntese ou mapa de evidências entre dois ou mais fichamentos sobre a mesma pergunta, ou quando pedir fichamentos de várias fontes para responder a uma pergunta comum. Não usar para fichamento de fonte única nem para fichamentos sem pergunta comum.
+
+Ler [`references/contrato-mapa-evidencias.md`](references/contrato-mapa-evidencias.md) e [`references/mapa-evidencias.md`](references/mapa-evidencias.md) antes de construir o mapa.
+
+Regras próprias deste modo.
+
+- Construir o mapa depois dos fichamentos individuais completos. Se um fichamento ainda não existir, produzi-lo primeiro segundo este protocolo.
+- O mapa aponta para os fichamentos e nunca copia resumão, citações ou extração metodológica. Cada linha leva `source_id` igual ao identificador do fichamento, como `F1`, e `locator` com a seção do fichamento e o localizador no documento original.
+- Partir da matriz de alegações e evidências da seção 5 de cada fichamento. Uma alegação entra quando é pertinente à pergunta comum, mesmo que não seja central no próprio texto.
+- O nível de leitura do mapa é o nível efetivo do fichamento. Fichamento de resumo ou excerto não sustenta método nem resultados.
+- O mapa trata de rastreabilidade de afirmações. Não é teste de hipótese, não impõe IMRaD e serve a perguntas descritivas, conceituais e interpretativas.
+
+Saída do modo.
+
+1. Pergunta comum e recorte, em uma ou duas frases.
+2. Lista de fontes, com identificador e referência completa de cada fichamento.
+3. Tabela com as colunas do contrato, uma linha por par de afirmação e fonte.
+4. Dependências entre fontes e apoio independente por afirmação.
+5. Situação de cada afirmação, sustentada, disputada, contradita ou sem resolução.
+6. Lacuna principal e o material que poderia resolvê-la.
+7. Declaração de cobertura do conjunto fichado, sem alegação de exaustividade.
+
+Quando o usuário pedir arquivo, entregar a tabela também como `mapa_evidencias.csv`, com o cabeçalho exato do contrato.
+
 ## Modo para textos longos
 
 Quando o documento exigir leitura em blocos, para cada bloco registre seções processadas, argumentos, conceitos, evidências, resultados, citações, tabelas, figuras e dúvidas. Atualize o ledger de cobertura.
@@ -566,6 +595,13 @@ Revise obrigatoriamente os pontos abaixo.
 - Os usos acadêmicos são específicos.
 - Tags e referências para seguir são recuperáveis.
 - Lacunas e dúvidas estão registradas.
+
+### Mapa entre fichamentos, quando produzido
+
+- Nenhuma linha aponta para fonte que não foi fichada.
+- Nenhuma relação `apoia` ou `contradiz` foi atribuída a fonte que apenas menciona o tema ou que não mediu o fenômeno.
+- Fontes dependentes compartilham `evidence_group` e foram contadas uma só vez.
+- A evidência contrária mais forte, a lacuna principal e o limite de cobertura estão visíveis.
 
 ## Template compacto
 
@@ -622,3 +658,7 @@ O piso de 2 mil palavras deve impedir respostas superficiais, sem estimular repe
 Citações diretas permanecem obrigatórias no resumão geral quando houver passagens adequadas e verificáveis para os pontos centrais.
 
 Um bom fichamento deve preservar conteúdo suficiente para escrita acadêmica futura, permitir localizar evidências no documento, diferenciar texto, inferência e crítica, cobrir todas as unidades argumentativas relevantes e registrar com transparência tudo o que não pôde ser determinado.
+
+## Atribuição
+
+O modo mapa entre fichamentos e o arquivo `references/mapa-evidencias.md` adaptam a skill `research-evidence` do projeto research-loop-skills, licença MIT, https://github.com/wrencanfly/research-loop-skills. O contrato comum do mapa é compartilhado com as demais skills deste repositório.

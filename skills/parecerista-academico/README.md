@@ -10,12 +10,18 @@ Depois da avaliação convencional, executa um **stress test adversarial** para 
 
 Também inclui regras de rastreabilidade, atomicidade das críticas, verificação de alegações de ausência, classificação de gravidade e separação entre comentários aos autores e recomendação confidencial ao editor.
 
+Depois das três passagens e antes da recomendação, a skill executa um **módulo de verificação** das afirmações centrais do manuscrito contra o material original. O módulo reformula cada afirmação com precisão, inspeciona a evidência bruta antes da interpretação dos autores, executa checagens observáveis com ponteiros, testa a explicação alternativa mais forte com um caso concreto de falha e emite um veredito qualitativo por afirmação: sustentada dentro dos limites, precisa de revisão, contradita ou sem resolução. A verificação é proporcional à consequência do erro, distingue checagens não tentadas de checagens que falharam, e concordância entre modelos não conta como evidência independente. A nota de verificação faz parte do parecer completo.
+
 ## Arquivo principal
 
-- [`SKILL.md`](SKILL.md) — núcleo, modos e rotas, versão 2.1.0.
-- [`references/`](references/) — protocolo, critérios por desenho, saídas, viabilidade e internacionalização.
+- [`SKILL.md`](SKILL.md) — núcleo, modos e rotas, versão 2.2.0.
+- [`references/`](references/) — protocolo, critérios por desenho, saídas, viabilidade, internacionalização, verificação de afirmações e contrato do mapa de evidências.
 - [`assets/casos-avaliacao.json`](assets/casos-avaliacao.json) — cenários sintéticos para ensaios de comportamento.
 - [`scripts/check_package.py`](scripts/check_package.py) — verificação de integridade do pacote.
+
+## O que muda na versão 2.2.0
+
+Módulo de verificação das afirmações centrais, integrado ao fluxo de avaliação entre as três passagens e a recomendação editorial. Cada afirmação central é reformulada com precisão, conferida contra o material original com checagens observáveis e ponteiros, testada contra a explicação alternativa mais forte com um caso concreto de falha, e recebe um veredito qualitativo: sustentada dentro dos limites, precisa de revisão, contradita ou sem resolução. A nota de verificação passa a fazer parte do parecer completo. Os vereditos alimentam a reconciliação e a classificação de gravidade, e nunca são convertidos em notas, médias ou probabilidades de aceite. O módulo é a Etapa H2 do protocolo, substitui o teste de explicação alternativa para as afirmações centrais em vez de duplicá-lo, e entra como item próprio na estrutura de saída do parecer completo. Em revisões de literatura, e quando o manuscrito vier com `mapa_evidencias.csv`, as afirmações seguem o contrato comum do mapa de evidências. Três casos comportamentais novos cobrem afirmação causal fraca, referência que existe mas não sustenta a frase e mapa recebido com apoio de metadados. O procedimento e um exemplo trabalhado estão em [`references/verificacao.md`](references/verificacao.md). O módulo adapta o procedimento de `research-verify`, do repositório research-loop-skills, licença MIT, disponível em https://github.com/wrencanfly/research-loop-skills.
 
 ## O que muda na versão 2.1.0
 
@@ -51,6 +57,6 @@ A skill apoia o julgamento humano. Não transforma uma execução de IA em parec
 
 ## Citação
 
-> Sampaio, Rafael Cardoso. *Parecerista Acadêmico*. Skill para agentes de IA. Versão 2.1.0. 2026.
+> Sampaio, Rafael Cardoso. *Parecerista Acadêmico*. Skill para agentes de IA. Versão 2.2.0. 2026.
 
 Licença MIT conforme o arquivo [LICENSE do repositório](https://github.com/cardososampaio/rcs-skills-academicas/blob/main/LICENSE).

@@ -8,11 +8,11 @@ O repositório reúne protocolos operacionais para busca bibliográfica, revisã
 
 | Skill | Finalidade | Versão |
 |---|---|---|
-| [Parecerista Acadêmico](skills/parecerista-academico/) | Avaliar manuscritos e produzir pareceres rastreáveis e construtivos | 2.1.0 |
-| [Fichamento Acadêmico](skills/fichamento-academico/) | Produzir fichamentos densos, verificáveis e reutilizáveis | 3.0.0 |
+| [Parecerista Acadêmico](skills/parecerista-academico/) | Avaliar manuscritos e produzir pareceres rastreáveis e construtivos | 2.2.0 |
+| [Fichamento Acadêmico](skills/fichamento-academico/) | Produzir fichamentos densos, verificáveis e reutilizáveis | 3.1.0 |
 | [Melhorar Prompts Acadêmicos](skills/melhorar-prompts-academicos/) | Criar, avaliar e reescrever prompts para tarefas acadêmicas | 1.0.0 |
-| [Escrita Acadêmica](skills/escritaacademica/) | Planejar, redigir, revisar, reestruturar, traduzir e auditar textos acadêmicos | 1.2.0 |
-| [Busca Acadêmica](skills/busca-academica/) | Buscar e revisar literatura brasileira e internacional, com CSV, BibTeX e relatórios | 1.0.0 |
+| [Escrita Acadêmica](skills/escritaacademica/) | Planejar, redigir, revisar, reestruturar, traduzir e auditar textos acadêmicos | 1.3.0 |
+| [Busca Acadêmica](skills/busca-academica/) | Buscar e revisar literatura brasileira e internacional, com CSV, BibTeX e relatórios | 1.2.0 |
 
 ### Parecerista Acadêmico
 
@@ -31,6 +31,7 @@ Principais recursos
 - separação entre parecer aos autores e recomendação confidencial ao editor
 - saídas por modo, viabilidade das correções e avaliação internacional adequada ao gênero
 - módulos de métodos mistos e texto como dado/IA, sem notas de qualidade ou probabilidades de aceite
+- verificação das afirmações centrais contra o material original, com checagens observáveis e veredito qualitativo por afirmação
 
 **Pasta** [`skills/parecerista-academico/`](skills/parecerista-academico/)  
 **Arquivo principal** [`SKILL.md`](skills/parecerista-academico/SKILL.md)
@@ -51,6 +52,7 @@ Principais recursos
 - crítica interna separada de crítica contextual
 - registro obrigatório de lacunas, dúvidas e limitações do arquivo
 - controle contra fabricação de páginas, citações, referências, dados e métodos
+- modo de mapa de evidências entre fichamentos sobre a mesma pergunta
  
 **Pasta** [`skills/fichamento-academico/`](skills/fichamento-academico/)  
 **Arquivo principal** [`SKILL.md`](skills/fichamento-academico/SKILL.md)
@@ -94,6 +96,7 @@ Principais recursos
 - diagnóstico interno proporcional e registro de alterações substantivas sem retirar autonomia autorizada
 - módulos de métodos mistos e texto como dado/IA, com critérios condicionais ao desenho
 - regras explícitas contra fabricação de dados, referências, páginas, citações, procedimentos e resultados
+- calibração de afirmações a partir de mapa de evidências recebido da busca ou do fichamento
 
 **Pasta** [`skills/escritaacademica/`](skills/escritaacademica/)  
 **Arquivo principal** [`SKILL.md`](skills/escritaacademica/SKILL.md)
@@ -110,16 +113,21 @@ Principais recursos
 - acionamento de integrações acadêmicas disponíveis, como Consensus, Scite e SciSpace
 - deduplicação conservadora, procedência dos registros, controle de versões e pendências de metadados
 - CSV, BibTeX, JSON e CSL JSON, bibliografia completa, matriz de evidências e manifesto de busca
+- mapa de evidências afirmação-fonte em CSV, com contrato validado pela auditoria
 - gráficos de produção por ano e mapas de calor, acompanhados dos dados em CSV e dos limites de interpretação
 - referências em APA ou ABNT conforme os idiomas e a preferência do usuário
 - BDTD apenas mediante pedido explícito e PDFs somente após aceite
 - recuperação e importação opcionais com easyScieloPack, sem exigir R para o fluxo principal
-- scripts centrais em Python 3.10 ou superior, sem dependências externas obrigatórias, e 75 testes automatizados
+- scripts centrais em Python 3.10 ou superior, sem dependências externas obrigatórias, e 100 testes automatizados
 
-**Versão** 1.0.0  
+**Versão** 1.2.0  
 **Pasta** [`skills/busca-academica/`](skills/busca-academica/)  
 **Arquivo principal** [`SKILL.md`](skills/busca-academica/SKILL.md)  
 **Uso e limites** [`README.md`](skills/busca-academica/README.md)
+
+## Mapa de evidências comum
+
+Quatro skills compartilham um mesmo contrato de mapa de evidências, que liga cada afirmação às fontes que a apoiam, contradizem ou não permitem decidir, com localizador e nível de leitura. A busca acadêmica produz o mapa da revisão e o valida por script. O fichamento acadêmico produz o mapa entre fichamentos. A escrita acadêmica usa o mapa para calibrar a força das afirmações. O parecerista acadêmico o usa na verificação de revisões de literatura. O contrato está em `references/contrato-mapa-evidencias.md` de cada uma dessas skills, em cópias idênticas conferidas por `tests/test_contrato_mapa.py`. Ele adapta padrões do projeto [research-loop-skills](https://github.com/wrencanfly/research-loop-skills), licença MIT.
 
 ## Estrutura
 
@@ -128,6 +136,8 @@ rcs-skills-academicas/
 ├── README.md
 ├── CITATION.cff
 ├── LICENSE
+├── tests/
+│   └── test_contrato_mapa.py
 └── skills/
     ├── parecerista-academico/
     │   ├── SKILL.md
