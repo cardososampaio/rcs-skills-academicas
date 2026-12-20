@@ -12,7 +12,7 @@ Buscar, verificar e revisar literatura acadêmica com o mesmo controle de refer�
 - Priorizar artigos de periódicos e artigos de revisão. Considerar papers de congressos e capítulos apenas quando recuperados por bases acadêmicas e pertinentes. Incluir esses tipos na busca quando solicitados ou quando a pergunta justificar, preservando a prioridade dos artigos. Não usar capítulos encontrados apenas na web como se estivessem indexados.
 - Não incluir teses, livros inteiros, preprints, notícias ou documentos governamentais no corpus padrão. Alterar os tipos quando o usuário pedir. BDTD exige pedido explícito.
 - Consultar primeiro OpenAlex, SciELO e DOAJ. Fazer depois recuperação complementar e enriquecimento com Crossref e Semantic Scholar. Uma base indisponível não bloqueia as demais nem vira uma consulta com zero resultados.
-- Quando o portal SciELO recusar a busca, o mecanismo recupera pelo OpenAlex os periódicos listados na SciELO e identifica esses registros como recuperação indireta. Havendo navegador ou conector disponível, pesquisar também o portal por essa via e importar os registros. Informar no relatório qual rota foi usada. Nunca descrever a rota indireta como busca direta na SciELO.
+- A SciELO é buscada em três camadas declaradas: portal direto, OpenAlex restrito a periódicos listados na SciELO e, quando o plano nomeia periódicos em `scielo_journals` com ISSN, DOAJ e Crossref por ISSN. O manifesto e a procedência de cada registro dizem qual camada recuperou o quê. Nenhuma camada indireta é descrita como busca direta no portal. Havendo navegador ou conector disponível, pesquisar também o portal por essa via e importar os registros. Informar no relatório qual rota foi usada. Nunca descrever a rota indireta como busca direta na SciELO.
 - Não consultar Oasisbr, DOAB ou LA Referencia neste fluxo.
 - Valorizar a produção brasileira sem aplicar automaticamente `language=pt`, afiliação BR ou um mínimo de citações. Estudo sobre o Brasil, afiliação brasileira, veículo brasileiro e idioma português são características distintas.
 - Pesquisar em português e nos idiomas definidos pelo escopo. Produção brasileira em inglês deve permanecer recuperável. Preservar os títulos originais e as grafias dos nomes.
@@ -88,7 +88,8 @@ python scripts/academic_search.py search --plan plano_busca.json --out resultado
 python scripts/academic_search.py import --input registros_plugin.json --source consensus --out complemento
 python scripts/academic_search.py merge --inputs resultados/registros.json complemento/registros.json --config configuracao.json --out consolidado
 python scripts/academic_search.py enrich --input consolidado/registros.json --out enriquecido
-python scripts/academic_search.py citations --input sementes.json --direction both --out citacoes
+python scripts/academic_search.py citations --input sementes.json --direction both --sources openalex,semantic_scholar --depth 1 --budget 200 --out citacoes
+python scripts/academic_search.py evaluate --input resultados/registros.json --expected assets/avaliacao-busca.json --question democracia-digital-brasil --out avaliacao.json
 python scripts/visualize_corpus.py --input corpus_anotado.json --population included --out figuras
 python scripts/audit_delivery.py --directory entrega --report entrega/relatorio.md --mode deep
 ```
@@ -145,3 +146,11 @@ Não atribuir consumo de tokens diretamente à transferência de bytes. A quanti
 ## Atribuição
 
 O mapa de evidências, seu contrato e validação, e o enquadramento da pergunta com padrão de evidência e regra de parada adaptam os procedimentos de `research-evidence`, `research-frame` e o registro `run.json` do projeto research-loop-skills, licença MIT, https://github.com/wrencanfly/research-loop-skills. Fontes, consultas, exportações, matriz de evidências, critérios de qualidade e a tabela de níveis de leitura são trabalho original deste repositório.
+
+## Versão 1.3.0
+
+A versão 1.3.0 acrescenta compilador de consulta por conceito com perdas de tradução declaradas por base, SciELO em três camadas, enriquecimento de campos em várias bases sem sobrescrever conflito, snowballing em OpenAlex e Semantic Scholar com profundidade e orçamento e conjunto de avaliação em `assets/avaliacao-busca.json`. O plano pode trazer `concepts` em vez de consultas prontas, com `compile_sources` e `compile_languages`, e as consultas compiladas ficam gravadas no plano executado. O mapa de evidências e seu contrato, da versão 1.2.0, permanecem como estavam.
+
+As consultas compiladas são podadas com critério declarado. Cada base que aceita expressão recebe uma consulta só, com os blocos conceituais e os idiomas da matriz da base reunidos numa expressão, português, inglês e espanhol em OpenAlex, SciELO e DOAJ, português e inglês em Semantic Scholar. O Crossref aceita só texto de relevância e mantém uma consulta por idioma, português e inglês. Idioma fora da matriz não é enviado àquela base como consulta compilada e fica declarado em `languages_pruned`. Na execução, família de consultas que só repete registro para, e consulta pulada fica listada no manifesto em `pruned_queries` com o motivo. A camada SciELO por ISSN roda uma vez por busca, com a expressão compilada no DOAJ e os termos do primeiro idioma compilado no Crossref. Relatar a poda no relatório da busca quando ela tiver pulado alguma consulta, sem apresentar cobertura podada como cobertura completa.
+
+O índice local da SciELO por colheita de metadados de periódicos nomeados não faz parte desta versão. Ele é etapa seguinte, com cobertura declarada por periódico e data, e não deve ser descrito como recurso disponível.

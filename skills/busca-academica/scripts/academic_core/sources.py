@@ -302,6 +302,7 @@ def search(client, source, query, config, options=None):
         raise ValueError("BDTD requires an explicit user request and bdtd_requested=true")
     options = dict(options or {})
     extra = dict(options.pop("provenance", None) or {})
+    issn = options.pop("issn", "")
     if options and source != "openalex":
         raise ValueError("scope, lens and relation apply only to OpenAlex")
     if options.get("lens") and options["lens"] not in LENSES:
@@ -347,6 +348,8 @@ def search(client, source, query, config, options=None):
             response = client.get("https://api.openalex.org/works", params)
         elif source == "crossref":
             params = {"query": query, "rows": count, "cursor": cursor}
+            if issn:
+                filters.append("issn:" + issn)
             if start:
                 filters.append(f"from-pub-date:{start}-01-01")
             if end:
@@ -357,7 +360,8 @@ def search(client, source, query, config, options=None):
                 params["mailto"] = os.getenv("CROSSREF_EMAIL")
             response = client.get("https://api.crossref.org/works", params)
         elif source == "doaj":
-            response = client.get("https://doaj.org/api/search/articles/" + quote(query, safe=""), {"page": page, "pageSize": count})
+            doaj_query = f'issn:"{issn}" AND ({query})' if issn else query
+            response = client.get("https://doaj.org/api/search/articles/" + quote(doaj_query, safe=""), {"page": page, "pageSize": count})
         elif source == "semantic_scholar":
             params = {"query": query, "fields": "paperId,title,year,authors,venue,abstract,externalIds,publicationTypes,journal,url,openAccessPdf,citationCount"}
             if start or end:
@@ -468,6 +472,105 @@ def search(client, source, query, config, options=None):
             if hasattr(client, "invalidate"):
                 client.invalidate(response)
             break
+    if out.status == "ok" and not out.records:
+        out.status = "empty"
+    return out
+
+
+def lookup(client, source, doi="", title=""):
+    """One-record lookup for field enrichment. Returns (record_or_None, status, error)."""
+    doi = normalize_doi(doi)
+    if source == "crossref" and doi:
+        params = {"mailto": os.getenv("CROSSREF_EMAIL")} if os.getenv("CROSSREF_EMAIL") else None
+        response = client.get("https://api.crossref.org/works/" + quote(doi, safe=""), params)
+        status, error = failure(response)
+        if status:
+            return None, status, error
+        raw = response.json()["message"]
+        return attach(crossref_record(raw), source, "DOI lookup", response, raw), "ok", ""
+    if source == "openalex":
+        params = {"per_page": 1}
+        if doi:
+            params["filter"] = "doi:" + doi
+        elif title:
+            params["search.title_and_abstract"] = title
+        else:
+            return None, "skipped", "no_doi_or_title"
+        if os.getenv("OPENALEX_API_KEY"):
+            params["api_key"] = os.getenv("OPENALEX_API_KEY")
+        response = client.get("https://api.openalex.org/works", params)
+        status, error = failure(response)
+        if status:
+            return None, status, error
+        items = response.json().get("results") or []
+        if not items:
+            return None, "empty", ""
+        return attach(openalex_record(items[0]), source, "DOI/title lookup", response, items[0]), "ok", ""
+    if source == "doaj":
+        query = f'doi:"{doi}"' if doi else f'title:"{title}"'
+        if not doi and not title:
+            return None, "skipped", "no_doi_or_title"
+        response = client.get("https://doaj.org/api/search/articles/" + quote(query, safe=""), {"page": 1, "pageSize": 1})
+        status, error = failure(response)
+        if status:
+            return None, status, error
+        items = response.json().get("results") or []
+        if not items:
+            return None, "empty", ""
+        return attach(doaj_record(items[0]), source, "DOI/title lookup", response, items[0]), "ok", ""
+    if source == "semantic_scholar":
+        if not doi:
+            return None, "skipped", "no_doi"
+        key = os.getenv("S2_API_KEY")
+        response = client.get("https://api.semanticscholar.org/graph/v1/paper/DOI:" + quote(doi, safe=""),
+                              {"fields": "paperId,title,year,authors,venue,abstract,externalIds,publicationTypes,journal,url,openAccessPdf,citationCount,fieldsOfStudy"},
+                              {"x-api-key": key} if key else {})
+        status, error = failure(response)
+        if status:
+            return None, status, error
+        raw = response.json()
+        return attach(s2_record(raw), source, "DOI lookup", response, raw), "ok", ""
+    return None, "skipped", "unsupported_lookup_source"
+
+def s2_relations(client, seed, direction, maximum):
+    """Semantic Scholar citing/references for one seed, bounded by maximum."""
+    paper_id = (seed.get("source_ids") or {}).get("semantic_scholar") or (("DOI:" + seed["doi"]) if seed.get("doi") else "")
+    if not paper_id:
+        return SearchResult("semantic_scholar", "", status="skipped", error="seed_without_s2_id_or_doi")
+    endpoint = "citations" if direction == "citing" else "references"
+    out = SearchResult("semantic_scholar", f"{endpoint}:{paper_id}", options={"route": "snowball_semantic_scholar"})
+    key = os.getenv("S2_API_KEY")
+    offset = 0
+    while len(out.records) < maximum:
+        count = min(100, maximum - len(out.records))
+        response = client.get(f"https://api.semanticscholar.org/graph/v1/paper/{quote(str(paper_id), safe=':')}/{endpoint}",
+                              {"fields": "paperId,title,year,authors,venue,abstract,externalIds,publicationTypes,journal,url,openAccessPdf,citationCount",
+                               "offset": offset, "limit": count},
+                              {"x-api-key": key} if key else {})
+        if response.raw_path:
+            out.raw_paths.append(raw_reference(response))
+        status, error = failure(response)
+        if status:
+            out.status, out.error = ("partial" if out.records else status), error
+            break
+        data = response.json()
+        items = data.get("data") or []
+        out.reported_total = data.get("total", out.reported_total)
+        for item in items:
+            raw = item.get("citingPaper") if direction == "citing" else item.get("citedPaper")
+            if not raw:
+                continue
+            rec = attach(s2_record(raw), "semantic_scholar", out.query, response, raw)
+            rec["provenance"][0].update({"route": "snowball_semantic_scholar", "direction": direction,
+                                         "seed_record_id": seed.get("record_id"), "seed_title": seed.get("title")})
+            out.records.append(rec)
+            if len(out.records) >= maximum:
+                break
+        offset += len(items)
+        if not items or (out.reported_total is not None and offset >= out.reported_total):
+            out.complete = True
+            break
+    out.truncated = len(out.records) >= maximum and not out.complete
     if out.status == "ok" and not out.records:
         out.status = "empty"
     return out

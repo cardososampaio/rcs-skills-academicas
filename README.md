@@ -76,17 +76,17 @@ Os pacotes ZIP prontos ficam em [`baixar/`](baixar). Depois de alterar uma skill
 
 | Skill | Versão |
 |---|---|
-| Busca Acadêmica | 1.2.0 |
+| Busca Acadêmica | 1.3.0 |
 | Fichamento Acadêmico | 3.1.0 |
 | Escrita Acadêmica | 1.3.0 |
 | Parecerista Acadêmico | 2.2.0 |
 | Melhorar Prompts Acadêmicos | 1.0.0 |
 
-Coleção na versão 1.5.0, de 6 de dezembro de 2026. O que mudou em cada skill está no `README.md` da pasta correspondente.
+Coleção na versão 1.6.0, de 19 de dezembro de 2026. O que mudou em cada skill está no `README.md` da pasta correspondente.
 
 ### Estado de verificação
 
-- A Busca Acadêmica tem 100 testes automatizados, todos aprovados em Linux com Python 3.13.
+- A Busca Acadêmica tem 114 testes automatizados, todos aprovados em Linux com Python 3.12.
 - Parecerista e Escrita têm verificadores de integridade do pacote, aprovados.
 - Um teste da raiz, `tests/test_contrato_mapa.py`, confere que o contrato do mapa de evidências é idêntico nas quatro skills que o usam.
 
@@ -102,7 +102,7 @@ tests/      teste do contrato comum do mapa de evidências
 
 ## Como citar
 
-> Sampaio, Rafael Cardoso. *Skills Acadêmicas*. Coleção de skills para agentes de IA. Versão 1.5.0. 2026. https://github.com/cardososampaio/rcs-skills-academicas
+> Sampaio, Rafael Cardoso. *Skills Acadêmicas*. Coleção de skills para agentes de IA. Versão 1.6.0. 2026. https://github.com/cardososampaio/rcs-skills-academicas
 
 Para citar uma skill específica, use o `CITATION.cff` da pasta dela.
 
